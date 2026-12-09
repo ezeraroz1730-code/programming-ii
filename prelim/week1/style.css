@@ -1,13 +1,63 @@
+
+/* GENERAL DESIGN */
 body {
-    background-color: lightblue;
-    color: black;
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    margin: 0;
+    padding: 0;
+    color: #333;
 }
 
-h1 {
-    color: darkblue;
-}
-
-p {
+/* HEADER */
+header {
+    background-color: #123c69;
     color: white;
-    background-color: gray;
+    text-align: center;
+    padding: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+/* SECTIONS */
+section {
+    background-color: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* HEADINGS */
+h2 {
+    color: #123c69;
+}
+
+/* TABLES */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th {
+    background-color: #123c69;
+    color: white;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+/* FOOTER */
+footer {
+    background-color: #123c69;
+    color: white;
+    text-align: center;
+    padding: 15px;
 }
