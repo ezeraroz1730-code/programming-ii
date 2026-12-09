@@ -1,0 +1,13 @@
+body {
+    background-color: lightblue;
+    color: black;
+}
+
+h1 {
+    color: darkblue;
+}
+
+p {
+    color: white;
+    background-color: gray;
+}
